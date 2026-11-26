@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head><title>Expense Tracker - Girija</title>
+<style>body{font-family:Arial;text-align:center;background:#fff3e0}
+input{padding:10px;margin:5px} button{padding:10px;background:green;color:white;border:none}</style>
+</head>
+<body>
+<h1>Expense Tracker 💰</h1>
+<input id="name" placeholder="Enna selavu?">
+<input id="amt" type="number" placeholder="Evlo?">
+<button onclick="add()">Add</button>
+<h3>Total: Rs. <span id="total">0</span></h3>
+<ul id="list"></ul>
+<script>
+let total=0;
+function add(){
+let n=document.getElementById("name").value;
+let a=Number(document.getElementById("amt").value);
+total+=a; document.getElementById("total").innerText=total;
+let li=document.createElement("li"); li.innerText=n+" - Rs."+a;
+document.getElementById("list").appendChild(li);
+}
+</script>
+</body>
+</html>
